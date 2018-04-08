@@ -15,7 +15,7 @@ Welcome to the Moon Engine Wiki! Here you will find full documentation for all f
 [Time library](https://github.com/J0shhT/MoonEngine/wiki/)
 > This library provides basic time information functions and counters.
 
-[Debug library](https://github.com/J0shhT/MoonEngine/wiki/)
+[Debug library](https://github.com/J0shhT/MoonEngine/wiki/Moon-Engine-Debug-Library)
 > This library provides basic debugging features when creating games with Moon Engine. This library serves as a replacement to the original Lua debug library.
 
 # Lua 5.3 Documentation
