@@ -10,7 +10,10 @@ Welcome to the Moon Engine Wiki! Here you will find full documentation for all f
 > These are data types that have been added by Moon Engine and are used extensively throughout the Moon Engine Lua API.
 
 [Basic functions](https://github.com/J0shhT/MoonEngine/wiki/)
-> These are functions and variables that have been added by Moon Engine that serve as an extension to the Lua basic library.
+> These are functions that have been added by Moon Engine that serve as an extension to the Lua basic library.
+
+[Time library](https://github.com/J0shhT/MoonEngine/wiki/)
+> This library provides basic time information functions and counters.
 
 [Debug library](https://github.com/J0shhT/MoonEngine/wiki/)
 > This library provides basic debugging features when creating games with Moon Engine. This library serves as a replacement to the original Lua debug library.
