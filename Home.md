@@ -12,7 +12,7 @@ Welcome to the Moon Engine Wiki! Here you will find full documentation for all f
 [Basic functions](https://github.com/J0shhT/MoonEngine/wiki/Moon-Engine-Basic-Functions)
 > These are functions that have been added by Moon Engine that serve as an extension to the Lua basic library.
 
-[Time library](https://github.com/J0shhT/MoonEngine/wiki/)
+[Time library](https://github.com/J0shhT/MoonEngine/wiki/Moon-Engine-Time-Library)
 > This library provides basic time information functions and counters.
 
 [Debug library](https://github.com/J0shhT/MoonEngine/wiki/Moon-Engine-Debug-Library)
