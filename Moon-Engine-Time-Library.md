@@ -61,34 +61,36 @@ void time.startTimer(string label)
 ``
 
 ### Description
-> Starts a stopwatch-like timer with the specified label. Use ``time.endTimer()`` with the same label to end the timer and get the elapsed time between the start and end.
+> Starts a stopwatch-like timer with the specified label. Use ``time.stopTimer()`` with the same label to end the timer and get the elapsed time between the start and end.
 
 ### Example
 ```lua
 time.startTimer("test")
 --some code here
-local elapsed = time.endTimer("test")
+local elapsed = time.stopTimer("test")
 print(elapsed)
 ```
 ```
+0.002618
 ```
 
 ***
 
-# time.endTimer
+# time.stopTimer
 ``
-number time.endTimer(string label)
+number time.stopTimer(string label)
 ``
 
 ### Description
-> Ends the timer started with ``time.startTimer()`` that had the specified label. This function returns, in seconds, how long was elapsed since the timer was started (with millisecond accuracy).
+> Stops the timer started with ``time.startTimer()`` that had the specified label. This function returns, in seconds, how long was elapsed since the timer was started (with millisecond accuracy).
 
 ### Example
 ```lua
 time.startTimer("test")
 --some code here
-local elapsed = time.endTimer("test")
+local elapsed = time.stopTimer("test")
 print(elapsed)
 ```
 ```
+0.002618
 ```
