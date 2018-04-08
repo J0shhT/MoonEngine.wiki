@@ -1,5 +1,5 @@
 # Moon Engine > Time Library
-This library provides basic debugging features when creating games with Moon Engine. This library serves as a replacement to the original Lua debug library, which has been removed in Moon Engine due to security reasons.
+This library provides basic time information functions and counters for measuring time inside your game. Some functions in here can be used as replacements of the time functions inside the ``os`` library of Lua, which is removed in Moon Engine.
 
 # time.epoch
 ``
@@ -7,7 +7,7 @@ int time.epoch()
 ``
 
 ### Description
-> Returns the number of seconds elapsed since the Unix Epoch (January 1st, 1970).
+> Returns the number of seconds elapsed since the Unix Epoch (January 1st, 1970). This number does not include millisecond accuracy and returns a whole number only. Use ``time.elapsed()`` if you need accurate millisecond time calculations.
 
 ### Example
 ```lua
@@ -21,29 +21,29 @@ print(time.epoch())
 
 # time.elapsed
 ``
-int time.elapsed()
+number time.elapsed()
 ``
 
 ### Description
-> Returns the number of seconds elapsed since the program started.
+> Returns the number of seconds elapsed since the program started, with millisecond accuracy included.
 
 ### Example
 ```lua
 print(time.elapsed())
 ```
 ```
-4.61
+0.24699999392033
 ```
 
 ***
 
 # time.frameDelta
 ``
-int time.frameDelta()
+number time.frameDelta()
 ``
 
 ### Description
-> Returns the number of seconds elapsed since the last frame was rendered.
+> Returns how long it took to render the last frame in seconds.
 
 ### Example
 ```lua
@@ -51,4 +51,44 @@ print(time.frameDelta())
 ```
 ```
 0.006936
+```
+
+***
+
+# time.startTimer
+``
+void time.startTimer(string label)
+``
+
+### Description
+> Starts a stopwatch-like timer with the specified label. Use ``time.endTimer()`` with the same label to end the timer and get the elapsed time between the start and end.
+
+### Example
+```lua
+time.startTimer("test")
+--some code here
+local elapsed = time.endTimer("test")
+print(elapsed)
+```
+```
+```
+
+***
+
+# time.endTimer
+``
+number time.endTimer(string label)
+``
+
+### Description
+> Ends the timer started with ``time.startTimer()`` that had the specified label. This function returns, in seconds, how long was elapsed since the timer was started (with millisecond accuracy).
+
+### Example
+```lua
+time.startTimer("test")
+--some code here
+local elapsed = time.endTimer("test")
+print(elapsed)
+```
+```
 ```
