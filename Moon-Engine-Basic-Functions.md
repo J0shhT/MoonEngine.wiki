@@ -1,4 +1,4 @@
-# Moon Engine > Basic functions
+# Moon Engine > Basic Functions
 These are functions that have been added by Moon Engine that serve as an extension to the Lua basic library. The functions listed below are not in any particular library and are placed inside the global environment. Therefore, refrain from making any variables with the same name as any of these on this page or you will run into problems.
 
 # warn
