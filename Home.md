@@ -9,7 +9,7 @@ Welcome to the Moon Engine Wiki! Here you will find full documentation for all f
 [Data types](https://github.com/J0shhT/MoonEngine/wiki/)
 > These are data types that have been added by Moon Engine and are used extensively throughout the Moon Engine Lua API.
 
-[Basic functions](https://github.com/J0shhT/MoonEngine/wiki/)
+[Basic functions](https://github.com/J0shhT/MoonEngine/wiki/Moon-Engine-Basic-Functions)
 > These are functions that have been added by Moon Engine that serve as an extension to the Lua basic library.
 
 [Time library](https://github.com/J0shhT/MoonEngine/wiki/)
