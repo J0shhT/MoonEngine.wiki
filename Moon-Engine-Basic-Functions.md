@@ -11,7 +11,10 @@ void warn(string message, ...)
 
 ### Example
 ```lua
-warn("Hello World!") --> "Hello World!" is added to the output in yellow text
+warn("Hello World!")
+```
+```
+Hello World!
 ```
 
 ***
@@ -27,7 +30,10 @@ string identity()
 ### Example
 ```lua
 -- When executing in the main game script
-print("The current identity is: " .. identity()) --> Prints "The current identity is: GameScript"
+print("The current identity is: " .. identity())
+```
+```
+The current identity is: GameScript
 ```
 
 ***
@@ -42,5 +48,8 @@ string version()
 
 ### Example
 ```lua
-print(version()) --> Prints "Alpha 1.06"
+print(version())
+```
+```
+Alpha 1.06
 ```
