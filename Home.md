@@ -6,7 +6,7 @@ Welcome to the Moon Engine Wiki! Here you will find full documentation for all f
 [Class reference](https://github.com/J0shhT/MoonEngine/wiki/)
 > This is a list of all game object classes that are usable in Moon Engine.
 
-[Data types](https://github.com/J0shhT/MoonEngine/wiki/)
+[Data types](https://github.com/J0shhT/MoonEngine/wiki/Moon-Engine-Data-Types)
 > These are data types that have been added by Moon Engine and are used extensively throughout the Moon Engine Lua API.
 
 [Basic functions](https://github.com/J0shhT/MoonEngine/wiki/Moon-Engine-Basic-Functions)
